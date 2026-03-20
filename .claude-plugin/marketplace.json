@@ -1,0 +1,20 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "innovyomai-plugins",
+  "description": "InnovyomAI custom plugins for Claude Code",
+  "owner": {
+    "name": "Krish"
+  },
+  "plugins": [
+    {
+      "name": "nectar",
+      "description": "Global development orchestrator. Scans any project, understands the stack, translates plain English into precise actions, and guides you through the right plugins and commands at every step of the SDLC.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/InnovyomAI/nectar-plugin.git"
+      },
+      "homepage": "https://github.com/InnovyomAI/nectar-plugin"
+    }
+  ]
+}
